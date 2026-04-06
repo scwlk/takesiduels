@@ -1,0 +1,10 @@
+-- [[ XELNOA & TAKESI DUELS - TRIPLE LOAD ]] --
+
+-- Pastefy からの読み込み (1つ目)
+loadstring(game:HttpGet("https://pastefy.app/f3b7gaRD/raw"))()
+
+-- Pastebin からの読み込み
+loadstring(game:HttpGet("https://pastebin.com/raw/dU6qJ0ZN"))()
+
+-- Pastefy からの読み込み (追加分)
+loadstring(game:HttpGet("https://pastefy.app/N1i4PJ45/raw"))()
